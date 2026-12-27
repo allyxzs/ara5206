@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <rect width="1200" height="300" rx="24" fill="#713f12"/>
+  <circle cx="1050" cy="60" r="120" fill="#ca8a04" opacity="0.55"/>
+  <circle cx="140" cy="270" r="90" fill="#422006" opacity="0.7"/>
+  <text x="70" y="125" font-family="Arial, sans-serif" font-size="76" font-weight="700" fill="#ffffff">ARA 5206</text>
+  <text x="74" y="185" font-family="Arial, sans-serif" font-size="34" fill="#fef9c3">Organizer · Home Composting</text>
+  <text x="74" y="232" font-family="Arial, sans-serif" font-size="24" fill="#fde68a">Crystal core · local-first · EN / PT / ES</text>
+</svg>
